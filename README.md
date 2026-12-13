@@ -14,6 +14,7 @@
   <a href="https://github.com/Burntgogi/ai-slop-thresher/releases/tag/v1.2.4"><img src="https://img.shields.io/badge/release-v1.2.4-315BFF" alt="릴리즈: v1.2.4"></a>
   <a href="#편집-기준"><img src="https://img.shields.io/badge/language-Korean-2f80ed" alt="윤문 대상 언어: 한국어"></a>
   <a href="#확인한-범위"><img src="https://img.shields.io/badge/checks-fixtures_passed-8a78d6" alt="검사: 저장된 가상 예문 검사 통과"></a>
+  <a href="https://github.com/Burntgogi/ai-slop-thresher/actions/workflows/checks.yml"><img src="https://github.com/Burntgogi/ai-slop-thresher/actions/workflows/checks.yml/badge.svg?branch=main" alt="CI 검사 상태"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-3aa675" alt="라이선스: Apache-2.0"></a>
 </p>
 
@@ -142,6 +143,10 @@ v1.0.0 제작 당시 지침을 5회 개선했고, 기본 예문 12개와 추가 
 읽은 리비전, 라이선스 원문과 구체적인 반영 범위는 [ATTRIBUTIONS.md](ATTRIBUTIONS.md)에 정리했습니다. 각 프로젝트의 유지관리자와 기여자께 감사드립니다.
 
 상단 배지는 [Shields.io](https://shields.io/badges/static-badge)로 표시합니다. 배지의 참고 경로와 각 항목의 뜻은 [화면 구성 문서](docs/github-frontpage.md)에 적었습니다.
+
+## 프로젝트 상태와 유지보수
+
+[Burntgogi](https://github.com/Burntgogi)가 유지보수합니다. 현재 릴리즈는 `v1.2.4`이며 Codex, Claude Code 등 [docs/installation.md](docs/installation.md)에 적힌 하네스를 지원합니다. 버그 제보, 윤문 사례와 PR은 GitHub Issues·Pull Requests에서 처리합니다. 자세한 절차는 [CONTRIBUTING.md](CONTRIBUTING.md)와 [SECURITY.md](SECURITY.md)를 참고하세요.
 
 ## 라이선스
 
