@@ -14,6 +14,7 @@
   <a href="https://github.com/Burntgogi/ai-slop-thresher/releases/tag/v1.2.4"><img src="https://img.shields.io/badge/release-v1.2.4-315BFF" alt="Release: v1.2.4"></a>
   <a href="#editing-rules"><img src="https://img.shields.io/badge/language-Korean-2f80ed" alt="Editing language: Korean"></a>
   <a href="#validation-scope"><img src="https://img.shields.io/badge/checks-fixtures_passed-8a78d6" alt="Checks: saved synthetic fixtures passed"></a>
+  <a href="https://github.com/Burntgogi/ai-slop-thresher/actions/workflows/checks.yml"><img src="https://github.com/Burntgogi/ai-slop-thresher/actions/workflows/checks.yml/badge.svg?branch=main" alt="CI checks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-3aa675" alt="License: Apache-2.0"></a>
 </p>
 
@@ -157,6 +158,10 @@ The projects below informed the editing criteria and documentation layout. The s
 [ATTRIBUTIONS.md](ATTRIBUTIONS.md) records the revisions reviewed, links to their license files, and the scope of each reference. Thanks to the maintainers and contributors who made this work available.
 
 The header badges use [Shields.io](https://shields.io/badges/static-badge). The [layout notes](docs/github-frontpage.md) explain their sources and labels.
+
+## Project status and maintenance
+
+Maintained by [Burntgogi](https://github.com/Burntgogi). The current release is `v1.2.4`, targeting Codex, Claude Code, and compatible agent harnesses listed in [docs/installation.md](docs/installation.md). Bug reports, editing edge cases, and pull requests are tracked via GitHub Issues and Pull Requests; see [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
 
 ## License
 
