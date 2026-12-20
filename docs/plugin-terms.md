@@ -2,7 +2,7 @@
 
 Publisher: Burntgogi. Updated: 21 December 2026.
 
-The plugin's instructions, reference documents, and bundled assets are distributed under [SE-PL-P-1.1](../LICENSE). Copyright notices and project references are provided in [NOTICE](../NOTICE) and [ATTRIBUTIONS.md](../ATTRIBUTIONS.md). The license states the applicable permissions, conditions, and warranty disclaimer.
+The plugin's instructions, reference documents, and bundled assets are distributed under [SE-PL-P-1.2](../LICENSE). Copyright notices and project references are provided in [NOTICE](../NOTICE) and [ATTRIBUTIONS.md](../ATTRIBUTIONS.md). The license states the applicable permissions, conditions, and warranty disclaimer.
 
 The plugin supplies editing instructions used by your host assistant. The host's own terms and usage rules continue to apply. The plugin does not provide an independent hosted editing service or require a separate publisher account.
 
@@ -14,7 +14,7 @@ Report problems through the [project issue tracker](https://github.com/Burntgogi
 
 ## 한국어 안내
 
-플러그인의 지침, 참고 문서와 이미지는 SE-PL-P-1.1으로 배포합니다. 사용 조건과 보증 관련 내용은 LICENSE를 따릅니다. 호스트의 이용 약관과 사용 규칙도 적용됩니다.
+플러그인의 지침, 참고 문서와 이미지는 SE-PL-P-1.2으로 배포합니다. 사용 조건과 보증 관련 내용은 LICENSE를 따릅니다. 호스트의 이용 약관과 사용 규칙도 적용됩니다.
 
 제공할 권한이 있는 글을 편집하고, 결과를 사용하거나 공개하기 전에 사실, 수치, 인용, 조건과 유보를 원문과 대조해 주세요. 이를 보존하도록 지침을 구성했어도 개별 결과에는 오류가 생길 수 있습니다.
 

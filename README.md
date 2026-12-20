@@ -14,7 +14,7 @@
   <a href="https://github.com/Burntgogi/ai-slop-thresher/releases/tag/v1.2.4"><img src="https://img.shields.io/badge/release-v1.2.4-315BFF" alt="릴리즈: v1.2.4"></a>
   <a href="#편집-기준"><img src="https://img.shields.io/badge/language-Korean-2f80ed" alt="윤문 대상 언어: 한국어"></a>
   <a href="#확인한-범위"><img src="https://img.shields.io/badge/checks-fixtures_passed-8a78d6" alt="검사: 저장된 가상 예문 검사 통과"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-SE--PL--P--1.1-blue" alt="라이선스: SE-PL-P-1.1"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-SE--PL--P--1.2-blue" alt="라이선스: SE-PL-P-1.2"></a>
 </p>
 
 <p align="center">
@@ -145,7 +145,7 @@ v1.0.0 제작 당시 지침을 5회 개선했고, 기본 예문 12개와 추가 
 
 ## 라이선스
 
-SE-PL-P-1.1으로 배포합니다. [LICENSE](LICENSE)에 전체 조건을, [NOTICE](NOTICE)와 [ATTRIBUTIONS.md](ATTRIBUTIONS.md)에 저작권 고지와 참고 자료를 담았습니다. 참고 프로젝트의 저작권과 라이선스는 각 원저작자에게 남습니다.
+SE-PL-P-1.2으로 배포합니다. [LICENSE](LICENSE)에 전체 조건을, [NOTICE](NOTICE)와 [ATTRIBUTIONS.md](ATTRIBUTIONS.md)에 저작권 고지와 참고 자료를 담았습니다. 참고 프로젝트의 저작권과 라이선스는 각 원저작자에게 남습니다.
 
 ## 문서
 

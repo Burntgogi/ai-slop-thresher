@@ -14,7 +14,7 @@
   <a href="https://github.com/Burntgogi/ai-slop-thresher/releases/tag/v1.2.4"><img src="https://img.shields.io/badge/release-v1.2.4-315BFF" alt="Release: v1.2.4"></a>
   <a href="#editing-rules"><img src="https://img.shields.io/badge/language-Korean-2f80ed" alt="Editing language: Korean"></a>
   <a href="#validation-scope"><img src="https://img.shields.io/badge/checks-fixtures_passed-8a78d6" alt="Checks: saved synthetic fixtures passed"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-SE--PL--P--1.1-blue" alt="License: SE-PL-P-1.1"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-SE--PL--P--1.2-blue" alt="License: SE-PL-P-1.2"></a>
 </p>
 
 <p align="center">
@@ -160,7 +160,7 @@ The header badges use [Shields.io](https://shields.io/badges/static-badge). The 
 
 ## License
 
-This project is licensed under SE-PL-P-1.1. See [LICENSE](LICENSE) for the terms and [NOTICE](NOTICE) and [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for copyright and reference information. Referenced projects retain their own copyrights and licenses.
+This project is licensed under SE-PL-P-1.2. See [LICENSE](LICENSE) for the terms and [NOTICE](NOTICE) and [ATTRIBUTIONS.md](ATTRIBUTIONS.md) for copyright and reference information. Referenced projects retain their own copyrights and licenses.
 
 ## Documentation
 

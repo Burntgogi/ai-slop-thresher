@@ -35,7 +35,7 @@ README에는 GitHub가 표시할 수 있는 이미지, 가운데 정렬 HTML, �
 | release | v1.1.0 | `#315BFF` | v1.1.0 공개 릴리즈 |
 | language | Korean | `#2f80ed` | 해당 언어 README의 편집 기준 |
 | checks | fixtures passed | `#8a78d6` | 해당 언어 README의 검증 범위 |
-| license | SE-PL-P-1.1 | `#3aa675` | LICENSE |
+| license | SE-PL-P-1.2 | `#3aa675` | LICENSE |
 
 `checks`는 저장된 가상 예문의 문자 검사 결과를 뜻한다. 독립적인 글쓰기 품질 평가를 뜻하지 않는다. `language`는 README의 언어가 아니라 윤문 대상 언어를 나타낸다. 영어 README는 한국어 스킬을 영어로 안내하며, 예문 번역도 별도의 영어 윤문 실험으로 표시하지 않는다.
 

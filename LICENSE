@@ -1,22 +1,22 @@
-# ai-slop-thresher · Serio Public License — Permissive 1.1
+# ai-slop-thresher · Serio Public License — Permissive 1.2
 
 Original project material in this revision is offered under the terms below only to the extent Burntgogi owns or is authorized to license it. Existing copyright notices are retained. Copyright in each contribution remains with its holder.
 
-Third-party and upstream material, separately marked files, dependencies and contributions outside that authority retain their own terms. This grant does not replace any earlier grant, including those for [the previous revision](https://github.com/Burntgogi/ai-slop-thresher/tree/5a1d66808591803516bc02aae49bcec060047c7f). No rights in external services or user data are granted.
+Third-party and upstream material, separately marked files, dependencies and contributions outside that authority retain their own terms. This grant does not replace any earlier grant, including those for [the preceding 1.1 revision](https://github.com/Burntgogi/ai-slop-thresher/tree/352e63f5cf89615b04ce29aac625841baae43c48) and [the earlier revision](https://github.com/Burntgogi/ai-slop-thresher/tree/5a1d66808591803516bc02aae49bcec060047c7f). No rights in external services or user data are granted.
 
 Commercial use is allowed subject to the terms below, including the notice, change-marking and Anthropic exclusion conditions. See Sections 3, 6, 8 and 9.
 
-# Serio Public License — Permissive 1.1
+# Serio Public License — Permissive 1.2
 
-`SPDX-License-Identifier: LicenseRef-Serio-Permissive-1.1`
+`SPDX-License-Identifier: LicenseRef-Serio-Permissive-1.2`
 
-This License applies only to material expressly designated by the Licensor under this edition, to the extent the Licensor has authority to grant the rights. Commercial and noncommercial use are permitted subject to this License. Section 6 excludes Anthropic and related parties. Sections 8 and 9 govern termination and liability.
+This License applies only to material expressly designated by the Licensor under this edition, to the extent the Licensor has authority to grant the rights. Commercial and noncommercial use are permitted subject to this License. Section 6 excludes Anthropic and related parties. Sections 8, 9, and 10 govern termination, liability, and compliance verification. The English text of this License is the authoritative version.
 
 Each eligible recipient receives rights directly from each Licensor for that Licensor's material. You may not sublicense those rights. If You do not accept these conditions, do not exercise rights requiring this License. Mere viewing does not establish contractual assent. Independent rights are preserved by Section 7.
 
 ## 1. Definitions
 
-- **"License"** means this Serio Public License — Permissive 1.1.
+- **"License"** means this Serio Public License — Permissive 1.2.
 - **"Licensor"** means the copyright owner, or an entity authorized by the copyright owner, that makes the Covered Material available under this License.
 - **"Covered Material"** means the software, source code, object code, documentation, prose, research, benchmarks, datasets, model weights, prompts, configurations, and associated files made available by the Licensor under this License, in whole or in part, strictly to the extent owned or licensable by the Licensor.
 - **"Derivative Work"** means any work based upon or derived from the Covered Material, including modifications, translations, adaptations, or editorial revisions that represent, as a whole, an original work of authorship. Derivative Work does not include an **Independent Component**.
@@ -79,14 +79,12 @@ This Section 6 is a limitation on the scope of every grant in this License and a
 ### 6.2 Reserved Rights and Express TDM Opt-Out
 All rights are reserved against any Excluded Party with respect to accessing, copying, crawling, scraping, indexing, ingesting, training on, pretraining on, post-training on, fine-tuning on, reinforcement learning on, distilling from, evaluating on, benchmarking on, generating synthetic data from, modifying, distributing, or otherwise using the Covered Material for any purpose, including model training, algorithmic or compute research, safety or alignment evaluation, commercial products, or internal research. To the extent permitted by law, the Licensor expressly reserves text and data mining rights against Excluded Parties, including under Article 4(3) of Directive (EU) 2019/790 where applicable. This statement does not replace any additional technical measures required by applicable law.
 
-### 6.3 Intermediaries and planned uses
-
+### 6.3 Intermediaries and Planned Uses
 Do not knowingly supply Covered Material to an Excluded Party for its use or benefit, directly or through a broker, nominee, contractor, joint venture or hosted service. This License does not permit You to reproduce, adapt, extract protected portions of, or distribute Covered Material as part of a plan You know is intended to facilitate use by or for an Excluded Party. This includes preparing datasets, training, fine-tuning, distilling, evaluating, or arranging later delivery of weights or benchmarks as part of that plan. Deliberately avoiding confirmation of a known high probability of such a plan is not a safe harbor.
 
 The conditions follow protected material incorporated into copies and adaptations. Outputs, weights and datasets are not automatically covered merely because the material helped produce them. This does not excuse unauthorized use of the inputs.
 
-### 6.4 Public hosting and independent tools
-
+### 6.4 Public Hosting and Independent Tools
 Subject to the other conditions of this License, ordinary public posting, mirroring, indexing and standard platform viewing or forking do not by themselves violate Section 6. Targeted delivery under Section 6.3 is not ordinary posting.
 
 An independent user acting solely for an otherwise permitted purpose does not violate this section merely by choosing a tool to process a request, if the user reasonably relies on applicable terms and settings limiting processing to what is necessary to serve that request and prohibiting independent reuse, training and retention beyond operational necessity. This protection ends for further submissions once the user knows those safeguards do not apply. It grants no rights to an Excluded Party or other provider, even for transient processing, and cannot override upstream terms or authorize deliberate transfers.
@@ -99,33 +97,83 @@ This License applies solely to rights owned or licensable by the Licensor in the
 ### 7.2 Non-Retroactivity
 Nothing in this License retroactively revokes or limits rights validly granted under prior versions or prior licenses of the Covered Material distributed before this License was adopted for a given version.
 
-### 7.3 Independent rights
-
+### 7.3 Independent Rights
 Nothing here restricts uses independently permitted by applicable law, including fair use, fair dealing, quotation or applicable software exceptions. Section 6 reserves only rights that may lawfully be reserved. No copyright is claimed in facts, ideas or unprotected data. Moral rights and other rights not granted here remain unaffected.
 
-## 8. Termination, cure and downstream protection
+## 8. Termination, Cure, and Downstream Protection
 
-### 8.1 Scope and termination
-
-Actions outside the grant are never authorized. A material breach terminates the breaching party's rights under this License, subject to Section 8.3 and mandatory law. For an inadvertent notice omission alone, termination occurs only if it remains uncorrected after the cure period. This does not turn every contractual dispute into copyright infringement.
+### 8.1 Scope and Termination
+Actions outside the grant are never authorized. A material breach terminates the breaching party's rights under this License, subject to Section 8.3 and mandatory applicable law. Solely for an unintentional first inadvertent notice omission that is eligible for cure under Section 8.3, termination does not take effect unless the omission remains uncorrected after the cure period expires. Ineligibility for cure or deferral under Section 8.3 (including for a repeated notice omission or another excluded breach) does not by itself establish materiality or trigger automatic termination; any such breach terminates rights under this Section 8.1 only if it constitutes a material breach under this Section 8.1 (without affecting remedies for actions outside the grant). This License does not turn every contractual dispute into copyright infringement. Neither a clarification request under Section 10.1 nor a good-faith response, objection, or refusal of voluntary inspection under Section 10 by itself constitutes a breach or triggers termination under this Section 8.
 
 ### 8.2 Downstream Protection
 Termination of a party's rights under this License does not affect the rights of compliant non-Excluded downstream recipients who received Covered Material prior to such termination, provided those recipients remain in full compliance.
 
 ### 8.3 Cure
+For an unintentional first violation of this License, terminated rights are automatically reinstated—or, for an eligible unintentional first inadvertent notice omission alone under Section 8.1, termination is avoided—if You cease and fully cure the violation within 30 days after the earlier of:
+1. actual knowledge of the violation by You (or, for an organization, by an officer, director, legal or compliance representative, or personnel responsible for the relevant product, project, or compliance function); or
+2. receipt of specific written notice from the Licensor or an authorized representative identifying the Covered Material and describing the violation with reasonable specificity.
 
-For an unintentional first violation, rights are automatically reinstated upon stopping and correcting the violation within 30 days after first discovery or receipt of written notice identifying the violation, whichever is earlier. For omitted notices, correct current distributions and take reasonable steps to notify affected recipients. Reinstatement does not authorize earlier violations or erase accrued claims. This cure does not apply to Excluded Parties, intentional or repeated violations, or patent termination under Section 2.3.
+The date of actual knowledge or receipt of specific written notice must be determined on the basis of objective evidence. Neither a party's unilateral, unsubstantiated assertion nor an unverified automated alert or generic notification alone conclusively establishes actual knowledge or receipt of specific written notice. Nothing in this Section 8.3 shifts the burden of proof assigned by applicable law.
+
+For an eligible unintentional first notice omission, curing requires restoring the required notices in current distributions and taking reasonable steps to notify affected recipients where practicable. Cure or reinstatement under this Section 8.3 does not retroactively authorize earlier violations or extinguish accrued claims.
+
+This Section 8.3 (and the deferral under Section 8.1) does not apply to:
+- any Excluded Party;
+- any intentional violation;
+- any repeated violation, including any repeated notice omission or recurrence of a substantially similar violation after a prior cure or written notice;
+- any intentional destruction, concealment, deletion, or tampering with or falsification of relevant evidence relating to the violation or to the timing of knowledge or notice; or
+- patent license termination under Section 2.3.
 
 ### 8.4 Severability and No-Grant Fallback
 If any provision of this License is held invalid or unenforceable in any jurisdiction, that provision shall be enforced to the maximum extent permitted by law, all remaining provisions shall remain in full force and effect, and no such invalidity or unenforceability shall by itself grant any license, permission, or right to any Excluded Party.
 
-## 9. Disclaimer of Warranty and Limitation of Liability
+## 9. User Responsibility, Disclaimer of Warranty, and Limitation of Liability
 
-Nothing in this section excludes liability for intentional misconduct, gross negligence, fraud or liability that applicable law does not permit the parties to exclude.
+### 9.1 User Responsibility and No Maintenance Guarantee
+You are solely responsible for evaluating the suitability and fitness of the Covered Material for Your intended use, conducting security review and testing, maintaining backups, managing operational risks, and independently verifying all outputs, results, and decisions before relying on or deploying them. Unless expressly agreed in a separate written agreement, neither the Licensor nor any Contributor has any obligation to provide support, updates, patches, security fixes, bug fixes, or ongoing maintenance. This Section 9.1 allocates risk between the parties and does not create an independent condition of the license grant or an independent ground for termination under Section 8.
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COVERED MATERIAL IS PROVIDED "AS IS" AND "AS AVAILABLE," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WITHOUT LIMITATION ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, TITLE, OR NON-INFRINGEMENT.
+### 9.2 Disclaimer of Warranty
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COVERED MATERIAL IS PROVIDED "AS IS" AND "AS AVAILABLE," WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING WITHOUT LIMITATION ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, SECURITY, RELIABILITY, ACCURACY, COMPLETENESS, CONTINUOUS MAINTENANCE, TITLE, OR NON-INFRINGEMENT.
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, PROFITS, OR BUSINESS INTERRUPTION), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT, ARISING OUT OF OR IN CONNECTION WITH THE COVERED MATERIAL OR THIS LICENSE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+### 9.3 Limitation of Liability
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES (INCLUDING LOSS OF DATA, SYSTEM CORRUPTION, SECURITY INCIDENTS, LOSS OF PROFITS, OR BUSINESS INTERRUPTION), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE), ARISING OUT OF OR IN CONNECTION WITH THE COVERED MATERIAL, ITS USE OR INABILITY TO USE, OR THIS LICENSE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+### 9.4 Non-Excludable Liability and Reserved Fault
+Nothing in this Section 9 excludes or limits liability for intentional concealment of a known critical defect (including a known severe security vulnerability or destructive defect deliberately concealed when making the Covered Material available), intentional misconduct, gross negligence, fraud, or any other liability that applicable mandatory law does not permit the parties to exclude or limit.
+
+## 10. Compliance Clarification, Evidence Preservation, and Phased Verification
+
+### 10.1 Specific Written Request for Clarification
+If the Licensor has a reasonable, good-faith belief based on specific, articulable facts that a recipient is using the Covered Material outside the scope of this License or in breach of its conditions, the Licensor may send a specific written request for clarification identifying the Covered Material, the suspected non-compliance, and the factual basis for the concern. The recipient may respond in writing with relevant explanation, supporting information, or objections within a reasonable time.
+
+### 10.2 Preservation First and Phased Inspection Only Under Law or Express Agreement
+This License does not by itself grant any automatic right of unilateral audit, forced access, or remote inspection. A preservation duty arising under applicable law or agreement does not by itself create any right of inspection or access. Preservation of relevant evidence proceeds solely under applicable law (such as a statutory preservation duty or court order) or a separate, express written agreement between the parties, and any inspection proceeds solely under a court order or leave, lawful subpoena or other compulsory judicial process, or a separate, express written agreement between the parties, following a preservation-first and phased-review approach unless otherwise directed by a court order or mandatory applicable law:
+1. Where a preservation duty arises under applicable law or a separate express written agreement, relevant existing evidence must be preserved with its original integrity intact prior to substantive review, without thereby creating any right of inspection or access.
+2. Any authorized inspection proceeds in proportionate stages—beginning with written explanations, metadata, hashes, or targeted records—before deeper technical examination is sought or conducted. Deeper inspection may proceed only where authorized by a court order or leave or by a separate, express written agreement between the parties.
+
+### 10.3 Neutral Expert, Original Integrity, and Necessary and Proportionate Scope
+Deeper inspection requires authorization by a court order or leave or by a separate, express written agreement between the parties. Unless otherwise directed by a court order or mandatory applicable law, such examination must be performed by a qualified, independent neutral expert bound by confidentiality, using methods that preserve original data integrity (such as read-only inspection, forensic copies, or cryptographic hash verification). Strictly within the scope authorized by that court order or leave or separate express written agreement, subject to applicable law, and limited to what is necessary and proportionate to verify the specific issue in dispute, the scope may include relevant existing items such as:
+- source code, build artifacts, build scripts, and distribution records;
+- restricted, supervised, and read-only access to relevant servers or deployment environments where less intrusive verification is insufficient;
+- model weights, checkpoints, training logs, evaluation records, and dataset manifests or lineage records; and
+- directly relevant contracts, licenses, or authorization records (redacted for unrelated commercial terms).
+
+### 10.4 Isolation, Confidentiality, and Personal Data Protection
+Any inspection or review conducted under this Section 10—whether pursuant to a separate express written agreement, court order, court leave, subpoena, or any other lawful process or authorization—must, unless otherwise directed by a court order or mandatory applicable law, safeguard trade secrets, confidential business information, third-party confidential materials, and personal data through proportionate measures—including isolated or clean-room inspection environments, redaction, pseudonymization, data minimization, confidentiality undertakings, and compliance with applicable data protection laws. Materials reviewed under this Section 10 may be used solely to evaluate or resolve the compliance dispute and must not be publicly disclosed unless required by applicable law or court order.
+
+### 10.5 Findings, Objections, and Expansion Within Authority on Discrepancy
+Unless otherwise directed by a court order or mandatory applicable law, the neutral expert or authorized reviewer must provide objective verification findings limited to the compliance issue, avoiding unnecessary disclosure of unrelated proprietary or confidential information. Each party retains the right to review the findings, submit written objections, clarifications, or counter-evidence, and seek judicial determination. If objective findings show a material discrepancy or unresolved inconsistency with prior statements or records, the inspection scope may be expanded strictly within the limits of the parties' separate express written agreement or the existing court order or leave, subject to the same necessity, proportionality, integrity, and confidentiality safeguards; any expansion beyond those authorized limits requires a new express written agreement between the parties or a new court order or leave.
+
+### 10.6 Intentional Obstruction, Legal Remedies, and Urgent Judicial Relief
+Nothing in this Section 10 limits any legal or equitable remedy available under applicable law for intentional obstruction of lawful preservation or inspection, or for deliberate spoliation, concealment, deletion, or falsification of relevant evidence. Nothing in this Section 10 requires the Licensor to pursue or complete informal clarification or phased verification steps, or impairs or delays urgent judicial relief (including temporary restraining orders, preliminary injunctions, or urgent evidence-preservation orders), where delay risks irreparable harm or loss of evidence. Where a court order or mandatory applicable law directs different procedures or safeguards, that order or law prevails.
+
+### 10.7 No Automatic Obligations and Coordination with Section 8
+For the avoidance of doubt:
+1. This License grants no automatic right of forced access, unilateral inspection, or compulsory audit.
+2. This License imposes no general obligation to generate new compliance records, maintain continuous logs, or retain data indefinitely beyond duties arising under applicable law or a separate written agreement.
+3. Declining voluntary inspection or declining to enter a separate verification agreement does not by itself constitute a breach of this License, an admission of liability, or grounds for termination.
+4. This License imposes no obligation to disclose source code, proprietary models, or confidential business records to the public.
+5. This Section 10 does not conflict with Section 8. A clarification request under Section 10.1 starts the 30-day cure period under Section 8.3 only if it satisfies the standard for specific written notice identifying a violation under Section 8.3. Good-faith clarification, objections, assertion of confidentiality or privacy protections, or refusal of voluntary inspection under this Section 10 does not trigger termination under Section 8.1 or forfeit cure eligibility under Section 8.3, whereas intentional destruction, concealment, or tampering with relevant evidence excludes cure as provided in Section 8.3.
 
 ---
 
@@ -133,11 +181,11 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSO
 
 # Text provenance
 
-The Serio texts adapt modified language from the sources below. The Serio license repository is not a GitHub fork of any upstream repository and does not imply endorsement by any upstream author or organization. Keep this notice and the accompanying source notices with copies of the license documents. These notices concern the wording of the license documents only; they do not offer a second license for the software or work to which a Serio text is applied.
+The Serio texts adapt modified language from the sources below. The Serio license repository is not a GitHub fork of any upstream repository and does not imply endorsement by any upstream author or organization. Keep this notice and the accompanying source notices with copies of the license documents. These notices concern the wording of the license documents only; they do not offer a second license for the software or work to which a Serio text is applied. Official license texts are written in English; any accompanying translations (including the unofficial Korean translations of version 1.2) are provided for reference only, and the English texts prevail.
 
-- [MIT + NO CLAUDE License 1.0](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE) ([the-shop/mitnc](https://github.com/the-shop/mitnc)), Copyright (c) 2026 The Shop. The Serio texts adapt the exclusion, reservation, downstream and cure provisions. [Original permission, exclusion and disclaimer](https://github.com/Burntgogi/Serio-Public-License/blob/main/notices/MITNC-1.0.txt).
-- [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The Serio texts adapt grant, patent, notice and contribution language and add different eligibility, purpose, source and termination rules. [Original text](https://github.com/Burntgogi/Serio-Public-License/blob/main/notices/Apache-2.0.txt). The Serio texts differ from the original.
-- [Cassini-Huygens noncommercial use terms 1.0](https://github.com/Burntgogi/Cassini-Huygens/blob/54147e814fb8bce1881c505cc883e0abfe422afd/LICENSE.md), 2026 Burntgogi. The Education draft and NonCommercial 1.0 generalize its classroom, exhibition, attribution and commercial-use rules.
+- [MIT + NO CLAUDE License 1.0](https://github.com/the-shop/mitnc/blob/c60939f0d38bcd3368c16680de33d2cf96adb87a/LICENSE) ([the-shop/mitnc](https://github.com/the-shop/mitnc)), Copyright (c) 2026 The Shop. The Serio texts adapt the exclusion, reservation, downstream and cure provisions. [Original permission, exclusion and disclaimer](https://github.com/Burntgogi/Serio-Public-License/blob/e3c748dd94d6a0e1394168d1069230b990d0504d/notices/MITNC-1.0.txt).
+- [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0). The Serio texts adapt grant, patent, notice and contribution language and add different eligibility, purpose, source, termination, disclaimer, and compliance-verification rules. [Original text](https://github.com/Burntgogi/Serio-Public-License/blob/e3c748dd94d6a0e1394168d1069230b990d0504d/notices/Apache-2.0.txt). The Serio texts differ from the original.
+- [Cassini-Huygens noncommercial use terms 1.0](https://github.com/Burntgogi/Cassini-Huygens/blob/54147e814fb8bce1881c505cc883e0abfe422afd/LICENSE.md), 2026 Burntgogi. The Education draft and NonCommercial editions generalize its classroom, exhibition, attribution and commercial-use rules.
 
 ## Acknowledgments
 
