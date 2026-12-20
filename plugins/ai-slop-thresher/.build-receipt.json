@@ -3,12 +3,12 @@
   "skills/ai-slop-thresher/references/edge-cases.md": "ab9a16a71067fbe62f9641c85636b1717739fc70afff6479c0670a15a2a3f3b2",
   "skills/ai-slop-thresher/SKILL.md": "305d22d73fc3450cc9023f36c28cbba08c9022147c459a1125d4c748ad28ce86",
   "skills/thresh/SKILL.md": "c60d7ab399810c397a67cfab0928ee1f6b0af91318ff576bc7abeec136bfacc5",
-  "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-  "NOTICE": "2b497d57ae1cb755c24e54275570b145a2158ca46beb88332f25660d24f8cfac",
+  "LICENSE": "f803ab8b0855328685265182ce2ab179ae8a68edff843e63da85e1abbad3f932",
+  "NOTICE": "684f88948ccf267cd055a49c4eacd0dd2f8901602969ce9acfabd7d479ea8238",
   "ATTRIBUTIONS.md": "6ae1ecdd5fa6f6bc027e93778150d5dc421aa9b2c4f47ae304935260d6459070",
   "skills/ai-slop-thresher/agents/openai.yaml": "da55cd85de865d735eb44e87164ab4b84d6f1302bdf244af270e799026f958e3",
   "skills/thresh/agents/openai.yaml": "780516022dff5199397b43ca48557126053333354bc923cdb123372f06bd0b37",
   "assets/ai-slop-thresher-icon.png": "1307f5532dff043f7aefdfd4d38b23d9bddd7245d24d69b2f97f7757964c4919",
-  ".codex-plugin/plugin.json": "c94a69b6b051118b6bf3ed00c23c9705ae326e65a775d1eb96a0123cb0151ec3",
-  ".claude-plugin/plugin.json": "e168ef5a0334044def8877859bf29c4982a33aeb269736aa6ad8946aa1df8b38"
+  ".codex-plugin/plugin.json": "9f73636bccce91d23a258f3167c965e4fa421cc2587779ab4ce2c23be18dc55e",
+  ".claude-plugin/plugin.json": "d96a060b5e6f056e60d2190160c313d26aa327c45606630a55f59a3b9b61af01"
 }
