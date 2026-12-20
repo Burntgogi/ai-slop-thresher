@@ -217,7 +217,7 @@ def plugin_files(root=ROOT, claude=True):
         "author": {"name": "Burntgogi"},
         "homepage": "https://github.com/Burntgogi/ai-slop-thresher",
         "repository": "https://github.com/Burntgogi/ai-slop-thresher",
-        "license": "Apache-2.0", "skills": "./skills/",
+        "license": "LicenseRef-Serio-Permissive-1.1", "skills": "./skills/",
         "interface": {"displayName": "AI Slop 탈곡기", "shortDescription": "뜻을 보존하며 AI 문체를 다듬는 한국어 윤문 스킬"},
     }
     manifest_source = plain_path(Path(root) / "integrations/codex/plugin.json")
